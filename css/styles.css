@@ -1,0 +1,75 @@
+h1 {
+    box-sizing: border-box;
+    font-family: 'Berkshire swash', handwritng;
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32.5px;
+    text-align: center;
+    margin-block-end: 28px;
+    -ms-text-size-adjust: 100%;
+    overflow-wrap: break-word;
+    display: block;
+}
+
+h2 {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-family: raleway, sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 26px;
+    text-align: center;
+    text-size-adjust: 100%;
+}
+
+p {
+    font-family:  raleway, sans-serif;
+    text-align: center;
+}
+
+.button {
+    background-color: rgb(255, 119, 15);
+    border-bottom-color: rgb(255, 119, 15);
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    border-bottom-width: 0px;
+    border-left-color: rgb(255, 119, 15);
+    border-right-style: solid;
+    border-right-width: 0px;
+    box-shadow: none;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    display: inline-block;
+    fill: rgb(255, 255, 255);
+    font-style: normal;
+    font-weight: 400;
+    line-height: 13.68px;
+    padding-bottom: 16px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 16px;
+    text-align: center;
+    text-size-adjust: 100%;
+    width: 201.484px;
+    border-radius: 999px;
+text-decoration: none;
+}
+
+body {
+    background-color: rgb(253, 181, 42);
+    text-align: center;
+    
+    
+}
+a:hover {
+    background-color: rgb(226, 220, 43);
+
+}
+h1:hover {
+    background-color: brown;
+}
+p::first-letter  {
+font-size: x-large;
+}
